@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.pageWrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ecf2ff;
+}
+
+.cardsWrapper {
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 600px;
+}
+
+/* LEFT CARD */
+
+.result {
+  width: 50%;
+  padding: 40px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(180deg, #7857ff, #2e2be9);
+  border-radius: 20px;
+}
+
+.result h2 {
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+.circle {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #4e21ca, #2421ca00);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle strong {
+  font-size: 48px;
+}
+
+.circle p {
+  opacity: 0.7;
+}
+
+.result h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.result p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* RIGHT CARD */
+
+.summary {
+  width: 50%;
+  padding: 35px;
+}
+
+.summary h2 {
+  margin-bottom: 20px;
+}
+
+.scoresContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f7ff;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.scoreTitle {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.scoreTitle p {
+  font-weight: 600;
+}
+
+.finalScore p {
+  color: #555;
+}
+
+.finalScore b {
+  color: black;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 30px;
+  border: none;
+  background: #303b59;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #111;
+}
